@@ -1,0 +1,17 @@
+/* App-specific styles */
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Full height for the app */
+#root {
+  min-height: 100vh;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(255, 183, 197, 0.4);
+  color: inherit;
+}
